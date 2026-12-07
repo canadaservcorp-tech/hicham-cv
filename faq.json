@@ -1,5 +1,14 @@
 {
   "agent_note": "This endpoint answers the questions recruiting agents ask most. For anything else, contact the candidate directly.",
+  "live_agent": {
+    "url": "https://candidate-agent-production.up.railway.app/chat",
+    "method": "POST",
+    "body": {
+      "question": "<your question>",
+      "agent_id": "<optional>"
+    },
+    "note": "Interactive endpoint — this candidate's agent answers recruiter questions in real time, including rationale for non-standard qualification profiles."
+  },
   "work_authorization": {
     "canada": true,
     "note": "Autorisé à travailler au Canada — legally entitled to work in Canada"
