@@ -1,0 +1,116 @@
+{
+  "basics": {
+    "name": "Hicham Zein Eddine",
+    "label": "Coordonnateur de l'immobilisation | Gestion d'actifs et gestion immobilière | Maintenance et sous-traitance | Transformation numérique et IA | Formateur",
+    "email": "hisham.sub1@hotmail.com",
+    "phone": "438-831-3611",
+    "url": "linkedin.com/in/hicham-zein-eddine",
+    "location": {
+      "city": "Laval",
+      "region": "QC",
+      "countryCode": "CA"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://linkedin.com/in/hicham-zein-eddine"
+      }
+    ],
+    "summary": "Autorisé à travailler au Canada — legally entitled to work in Canada | 21+ ans d'expérience en construction, génie civil et gestion de bâtiments (Canada, EAU, Qatar) | Réduction des coûts de maintenance de 25 % dès la première année chez La Maison Benoît Labre | Gère actuellement l'entière maintenance de 6 immeubles (~100 logements) pour un OBNL montréalais | Technologue professionnel — demande de permis OTPQ en cours | Équivalence d'études MIFI en cours (reconnaissance du diplôme TS)"
+  },
+  "work": [
+    {
+      "name": "La Maison Benoît Labre (OBNL)",
+      "position": "Coordonnateur de l'immobilisation et de la mutualisation",
+      "location": "Montréal, QC",
+      "startDate": "mai 2026 - présent",
+      "highlights": [
+        "Planification travaux majeurs/rénovation du parc immobilier",
+        "Mutualisation avec réseau d'OBNL (accompagnement Centraide)",
+        "Appels d'offres, soumissions, contrats",
+        "Équipe maintenance, 6 immeubles (~100 logements)",
+        "CNESST, numérisation GMAO"
+      ]
+    },
+    {
+      "name": "La Maison Benoît Labre",
+      "position": "Responsable de maintenance et chef d'équipe",
+      "location": "Montréal, QC",
+      "startDate": "sept. 2024 - mai 2026",
+      "highlights": [
+        "Immeubles résidentiels multi-étages; sous-traitants CVAC/élec/plomberie/FFS",
+        "Achats, inventaire, flotte"
+      ]
+    },
+    {
+      "name": "Jingtian Building Contracting",
+      "position": "Chargé de projet - TSB Etihad Rail",
+      "location": "Fujairah, EAU",
+      "startDate": "janv. 2022 - mai 2024",
+      "highlights": []
+    },
+    {
+      "name": "Pirnar Doors",
+      "position": "Superviseur installation / équipes terrain + formateur (350 h)",
+      "location": "Dubaï/Abu Dhabi, EAU",
+      "startDate": "févr. 2018 - janv. 2022",
+      "highlights": []
+    },
+    {
+      "name": "Al Zelal Al Qataria",
+      "position": "Chef de projet puis DG — projets >130 M$ CAD (tramway Lusail, métro Doha)",
+      "location": "Doha, Qatar",
+      "startDate": "2007 - 2017",
+      "highlights": []
+    },
+    {
+      "name": "Bin Omran",
+      "position": "Génie civil - construction routière",
+      "location": "Qatar",
+      "startDate": "2002 - 2007",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "TS Bâtiment/travaux publics/topographie (Liban 2004) — permis OTPQ en cours"
+    },
+    {
+      "institution": "BT Bâtiment/travaux publics (Liban 2001)"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "IPENZ Engineering NZ Graduate Member (2016)"
+    },
+    {
+      "name": "Carte ASP Construction (2025)"
+    },
+    {
+      "name": "Agent liaison SST TÉLUQ/CNESST (2025)"
+    },
+    {
+      "name": "Sécurité incendie (2026)"
+    },
+    {
+      "name": "MMP module 1 PEMAC (2026)"
+    },
+    {
+      "name": "HSP leadership (2026)"
+    },
+    {
+      "name": "ASP Gestion entreprise construction EMCM (2026)"
+    }
+  ],
+  "languages": [
+    {
+      "language": "français"
+    },
+    {
+      "language": "anglais"
+    },
+    {
+      "language": "arabe"
+    }
+  ]
+}

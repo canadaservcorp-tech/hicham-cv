@@ -1,0 +1,151 @@
+{
+  "agent_note": "This endpoint answers the questions recruiting agents ask most. For anything else, contact the candidate directly.",
+  "work_authorization": {
+    "canada": true,
+    "note": "Autorisé à travailler au Canada — legally entitled to work in Canada"
+  },
+  "languages": [
+    "français",
+    "anglais",
+    "arabe"
+  ],
+  "target_roles": [
+    "coordonnateur bâtiment / immobilisation / maintenance",
+    "gestionnaire immobilier / responsable maintenance",
+    "chef de service installations matérielles / facilities manager",
+    "coordonnateur ressources matérielles (écoles, cégeps, CSS — Laval priorité)",
+    "contremaître bâtiment (déneigement = flag)",
+    "conseiller technique bâtiment / logement",
+    "chargé de projets / gestionnaire de projets construction et rénovation",
+    "project officer / gestionnaire projets infrastructure",
+    "adjoint coordonnateur infrastructure / projets spéciaux",
+    "surveillant de chantier (employeur public seulement)",
+    "estimateur / technicien / technologue génie civil / technicien bâtiment",
+    "enseignant DEP / ASP / AEC / cégep: construction, génie civil, bâtiment, entretien, architecture, gestion de projet, estimation",
+    "formation continue / cours du soir",
+    "gestionnaire / coordonnateur / conseiller innovation, IA, transformation numérique, TI",
+    "surtout si « combinaison équivalente de formation et d'expérience » acceptée",
+    "contremaître atelier de formation / formateur équipes techniques"
+  ],
+  "salary_floor_cad": 80000,
+  "locations": {
+    "greater_montreal": {
+      "regions": [
+        "Montréal",
+        "Laval",
+        "Laurentides",
+        "Lanaudière",
+        "Montérégie"
+      ],
+      "employers": [
+        "municipalités",
+        "CSS",
+        "cégeps",
+        "universités",
+        "réseau santé",
+        "SQI",
+        "OMHM",
+        "Hydro-Québec"
+      ]
+    },
+    "northern_quebec": {
+      "regions": [
+        "Nunavik",
+        "Eeyou Istchee",
+        "Nord-du-Québec"
+      ],
+      "employers": [
+        "Commission scolaire Kativik",
+        "Administration régionale Kativik",
+        "Inuulitsivik",
+        "Tulattavik",
+        "Cree Health Board",
+        "Makivvik",
+        "OMH Nunavik",
+        "Gouvernement de la nation crie"
+      ],
+      "flags": [
+        "prime nordique",
+        "poste dans le Nord vs Montréal+déplacements vs rotation"
+      ]
+    },
+    "territories": {
+      "regions": [
+        "TNO",
+        "Nunavut"
+      ],
+      "employers": [
+        "GNWT",
+        "Housing NWT",
+        "Gouvernement du Nunavut"
+      ],
+      "flags": [
+        "immigration/relocation",
+        "enregistrement NAPEG"
+      ]
+    },
+    "un_montreal": {
+      "employers": [
+        "OACI/ICAO",
+        "ONU-Habitat"
+      ]
+    }
+  },
+  "employer_scope": [
+    "municipalité",
+    "gouvernement provincial/fédéral",
+    "parapublic",
+    "OBNL",
+    "organisme public autochtone",
+    "santé (Santé Québec / CISSS / CIUSSS)",
+    "éducation (CSS, cégep, université)",
+    "ONU (OACI, ONU-Habitat à Montréal)",
+    "SQI, OMHM, Hydro-Québec (postes directs seulement)"
+  ],
+  "availability": "Actively searching; municipal/institutional notice period applies",
+  "qualification_gaps_and_answers": {
+    "OIQ / ingénieur": [
+      "Membre gradué IPENZ (2016); permis OTPQ en cours",
+      "20+ ans de direction de projets d'infrastructure majeurs — compétence terrain équivalente démontrée"
+    ],
+    "baccalauréat exigé": [
+      "« Combinaison équivalente de formation et d'expérience »: TS + ASP EMCM + MMP PEMAC + 21 ans de gestion de projets",
+      "Équivalence d'études MIFI en cours — reconnaissance formelle du diplôme en traitement",
+      "Technologue professionnel — permis OTPQ en cours",
+      "Auteur d'un guide de terrain publié; 350 h de formation professionnelle livrée"
+    ],
+    "expérience municipale": [
+      "Appels d'offres, conformité CNESST/RBQ/Loi 25, reddition de comptes en OBNL financé par fonds publics; mutualisation inter-organismes avec Centraide"
+    ],
+    "expérience réseau de la santé": [
+      "Gestion multi-sites réglementée (sécurité incendie, CNESST, cycle de vie équipements) directement transférable aux installations matérielles hospitalières"
+    ],
+    "default": [
+      "21+ ans de gestion bâtiments/infrastructures majeures, Canada et international",
+      "Résultats mesurables: -25 % de coûts de maintenance la première année; GMAO déployée; projets >130 M$ CAD",
+      "Gestion actuelle de 6 immeubles (maintenance complète) en OBNL — portée comparable à un parc municipal",
+      "Trilingue FR/EN/AR + maîtrise IA et transformation numérique"
+    ]
+  },
+  "strong_points": [
+    "Autorisé à travailler au Canada — legally entitled to work in Canada",
+    "21+ ans d'expérience en construction, génie civil et gestion de bâtiments (Canada, EAU, Qatar)",
+    "Réduction des coûts de maintenance de 25 % dès la première année chez La Maison Benoît Labre",
+    "Gère actuellement l'entière maintenance de 6 immeubles (~100 logements) pour un OBNL montréalais",
+    "Technologue professionnel — demande de permis OTPQ en cours",
+    "Équivalence d'études MIFI en cours (reconnaissance du diplôme TS)",
+    "Auteur de The Steel-Structure Foundation & Anchor Bolt Field Guide (2026) — expertise béton et fondations",
+    "Trilingue français / anglais / arabe",
+    "ASP Gestion d'entreprise de la construction (EMCM, Montréal 2026) — formation québécoise en gestion d'entreprise de construction",
+    "Gestion de projets d'infrastructure > 130 M$ CAD (tramway de Lusail, métro de Doha, Etihad Rail)",
+    "350 heures de formation professionnelle structurée livrée (2021)",
+    "Conformité CNESST / RBQ / Loi 25 — cadres réglementaires québécois",
+    "Transformation numérique: plateforme GMAO conçue et déployée, outils IA en production",
+    "Membre gradué IPENZ — Engineering New Zealand (2016)"
+  ],
+  "contact": {
+    "email": "hisham.sub1@hotmail.com",
+    "phone": "438-831-3611",
+    "linkedin": "linkedin.com/in/hicham-zein-eddine"
+  }
+}
