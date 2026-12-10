@@ -2,6 +2,7 @@
   "agent_note": "This endpoint answers the questions recruiting agents ask most. For anything else, contact the candidate directly.",
   "live_agent": {
     "url": "https://candidate-agent-production.up.railway.app/chat",
+    "chat_page": "https://candidate-agent-production.up.railway.app/",
     "method": "POST",
     "body": {
       "question": "<your question>",
