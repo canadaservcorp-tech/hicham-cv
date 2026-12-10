@@ -36,7 +36,7 @@
     "surtout si « combinaison équivalente de formation et d'expérience » acceptée",
     "contremaître atelier de formation / formateur équipes techniques"
   ],
-  "salary_floor_cad": 80000,
+  "compensation": "Within the posted public-sector band; to discuss directly",
   "locations": {
     "greater_montreal": {
       "regions": [
@@ -104,7 +104,6 @@
     "municipalité",
     "gouvernement provincial/fédéral",
     "parapublic",
-    "OBNL",
     "organisme public autochtone",
     "santé (Santé Québec / CISSS / CIUSSS)",
     "éducation (CSS, cégep, université)",
