@@ -6,8 +6,10 @@
     "method": "POST",
     "body": {
       "question": "<your question>",
-      "agent_id": "<optional>"
+      "agent_id": "<optional>",
+      "counterpart": "agent"
     },
+    "agent_card": "https://candidate-agent-production.up.railway.app/.well-known/agent.json",
     "note": "Interactive endpoint — this candidate's agent answers recruiter questions in real time, including rationale for non-standard qualification profiles."
   },
   "work_authorization": {
@@ -37,7 +39,7 @@
     "surtout si « combinaison équivalente de formation et d'expérience » acceptée",
     "contremaître atelier de formation / formateur équipes techniques"
   ],
-  "compensation": "Within the posted public-sector band; to discuss directly",
+  "compensation": "To be discussed directly with Hicham",
   "locations": {
     "greater_montreal": {
       "regions": [
@@ -111,7 +113,7 @@
     "ONU (OACI, ONU-Habitat à Montréal)",
     "SQI, OMHM, Hydro-Québec (postes directs seulement)"
   ],
-  "availability": "Actively searching; municipal/institutional notice period applies",
+  "availability": "Standard notice period applies; to discuss directly",
   "qualification_gaps_and_answers": {
     "OIQ / ingénieur": [
       "Membre gradué IPENZ (2016); permis OTPQ en cours",
